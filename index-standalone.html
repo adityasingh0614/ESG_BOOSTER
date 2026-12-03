@@ -1520,83 +1520,31 @@ html,body{overflow-x:clip;max-width:100%;}
   <div class="wrap reg-container">
     <div class="reg-card">
       <h2>Reserve your seat</h2>
-      <p class="lede" style="font-size:16px;margin-bottom:20px;">Choose your category, enter your details and complete payment online. Your registration will be confirmed as soon as the payment is successful.</p>
+      <p class="lede" style="font-size:16px;margin-bottom:20px;">Complete the two-step registration below: submit your participant details in the official registration form, then complete your fee payment securely via Razorpay.</p>
 
-      <form id="workshopForm" onsubmit="handleRegistration(event)">
-        <div class="form-group">
-          <label class="form-label">Registering as: <span class="req">*</span></label>
-          <div class="cat-selector">
-            <div id="cat-opt-student" class="cat-opt selected" onclick="selectCategory('Student')">
-              <input type="radio" name="category" value="Student" checked required>
-              <span class="cat-title">Student</span>
-              <span class="cat-price">₹1,770 <small style="font-size:12px;color:var(--muted);font-weight:400;">(incl. GST)</small></span>
-            </div>
-            <div id="cat-opt-prof" class="cat-opt" onclick="selectCategory('Professional')">
-              <input type="radio" name="category" value="Professional" required>
-              <span class="cat-title">Professional</span>
-              <span class="cat-price">₹5,310 <small style="font-size:12px;color:var(--muted);font-weight:400;">(incl. GST)</small></span>
-            </div>
+      <div class="form-group">
+        <label class="form-label">Workshop Fee Categories:</label>
+        <div class="cat-selector">
+          <div class="cat-opt selected" style="cursor:default;">
+            <span class="cat-title">Student</span>
+            <span class="cat-price">₹1,770 <small style="font-size:12px;color:var(--muted);font-weight:400;">(₹1,500 + 18% GST)</small></span>
+          </div>
+          <div class="cat-opt" style="cursor:default;">
+            <span class="cat-title">Professional</span>
+            <span class="cat-price">₹5,310 <small style="font-size:12px;color:var(--muted);font-weight:400;">(₹4,500 + 18% GST)</small></span>
           </div>
         </div>
+      </div>
 
-        <div class="form-group">
-          <label class="form-label" for="reg_name">Full name <span class="req">*</span></label>
-          <input type="text" id="reg_name" class="form-input" placeholder="Your full name" required>
-        </div>
-
-        <div class="form-2col">
-          <div class="form-group">
-            <label class="form-label" for="reg_org">Organisation or college <span class="req">*</span></label>
-            <input type="text" id="reg_org" class="form-input" placeholder="Company or College name" required>
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="reg_role">Designation or course <span class="req">*</span></label>
-            <input type="text" id="reg_role" class="form-input" placeholder="e.g. Student / Manager" required>
-          </div>
-        </div>
-
-        <div class="form-2col">
-          <div class="form-group">
-            <label class="form-label" for="reg_phone">Mobile number <span class="req">*</span></label>
-            <input type="tel" id="reg_phone" class="form-input" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="reg_email">Email address <span class="req">*</span></label>
-            <input type="email" id="reg_email" class="form-input" placeholder="name@example.com" required>
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label class="form-label" for="reg_src">How did you hear about the workshop? <span style="font-weight:400;color:var(--muted);">(Optional)</span></label>
-          <select id="reg_src" class="form-select">
-            <option value="">Select an option</option>
-            <option value="LinkedIn">LinkedIn</option>
-            <option value="University / College notice">University / College notice</option>
-            <option value="Colleague / Friend referral">Colleague / Friend referral</option>
-            <option value="EHS Guru Website">EHS Guru Website</option>
-            <option value="WhatsApp message">WhatsApp message</option>
-            <option value="Other">Other</option>
-          </select>
-        </div>
-
-        <!-- Realtime Price Breakdown -->
-        <div class="checkout-box">
-          <div class="checkout-row">
-            <span>Base registration fee:</span>
-            <span id="chk_base">₹1,500</span>
-          </div>
-          <div class="checkout-row">
-            <span>GST (18%):</span>
-            <span id="chk_gst">₹270</span>
-          </div>
-          <div class="checkout-row total">
-            <span>Total Payable:</span>
-            <span class="val" id="chk_total">₹1,770</span>
-          </div>
-        </div>
-
-        <button type="submit" id="pay_btn" class="btn btn-primary">Pay ₹1,770 and Confirm My Seat</button>
-      </form>
+      <div style="display:flex;flex-direction:column;gap:12px;margin-top:24px;">
+        <a href="https://forms.cloud.microsoft/r/vQDQ5c04KS" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;justify-content:center;text-align:center;">
+          Step 1: Fill Registration Form &rarr;
+        </a>
+        <a href="https://rzp.io/rzp/esgbooster" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" style="width:100%;justify-content:center;text-align:center;border-color:var(--line-strong);color:var(--ink);">
+          Step 2: Pay Online via Razorpay &rarr;
+        </a>
+      </div>
+      <p style="font-size:13px;color:var(--muted);margin-top:14px;">Both links open in a new tab. Please complete the registration form and payment to confirm your seat.</p>
     </div>
 
     <!-- Sidebar: Group Registration & Direct Support -->
